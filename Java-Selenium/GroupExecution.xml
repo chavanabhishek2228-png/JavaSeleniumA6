@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <groups>
+    	<run>
+    		<include name="Bollywood"></include>
+    		<exclude name="PanIndia"></exclude>
+    		<exclude name="Tollywood"></exclude>
+    	</run>
+    </groups>
+    <classes>
+      <class name="org.automation.groupExecution.JanhviKapoor"/>
+      <class name="org.automation.groupExecution.KajalAggarwal"/>
+      <class name="org.automation.groupExecution.NanaPatekar"/>
+      <class name="org.automation.groupExecution.PoojaHegde"/>
+      <class name="org.automation.groupExecution.AlluArjun"/>
+      <class name="org.automation.groupExecution.Sreeleela"/>
+      <class name="org.automation.groupExecution.SaiPallavi"/>
+      <class name="org.automation.groupExecution.Samantha"/>
+      <class name="org.automation.groupExecution.ShraddhaKapoor"/>
+      <class name="org.automation.groupExecution.EmraanHashmi"/>
+      <class name="org.automation.groupExecution.YamiGautam"/>
+      <class name="org.automation.groupExecution.KalyaniPriyadarshan"/>
+      <class name="org.automation.groupExecution.KeerthySuresh"/>
+      <class name="org.automation.groupExecution.Yash"/>
+      <class name="org.automation.groupExecution.AnushkaShetty"/>
+      <class name="org.automation.groupExecution.MrunalThakur"/>
+      <class name="org.automation.groupExecution.Kajol"/>
+      <class name="org.automation.groupExecution.Nayanthara"/>
+      <class name="org.automation.groupExecution.RaashiKhanna"/>
+      <class name="org.automation.groupExecution.SayajiShinde"/>
+      <class name="org.automation.groupExecution.PawanKalyan"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
