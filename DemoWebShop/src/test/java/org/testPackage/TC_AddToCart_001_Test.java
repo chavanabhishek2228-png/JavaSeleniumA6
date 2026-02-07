@@ -11,7 +11,7 @@ import org.testng.asserts.SoftAssert;
 public class TC_AddToCart_001_Test extends BaseTest
 {
 	
-	public void addTOCart()
+	public void addTOCart() throws InterruptedException
 	{
 		BasePage bp = new BasePage(driver);
 		bp.getElectronicsLink().click();
@@ -19,6 +19,7 @@ public class TC_AddToCart_001_Test extends BaseTest
 		ElectronicsPage ep = new ElectronicsPage(driver);
 		ep.getCellPhone().click();
 		
+		Thread.sleep(2000);
 		CellPhonePage cpp = new CellPhonePage(driver);
 		cpp.getSmartphoneAddTOCartButton().click();
 		
